@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-23T05:26:58.975278+00:00",
+  "generatedAt": "2026-12-24T05:26:53.209517+00:00",
   "converter": "SafariConverterLib 4.3.1",
   "converterCommit": "1cfdcaf042880a5e0027a8fc6f7ebf9ee667acc9",
   "safariVersion": 26,
   "advancedBlocking": false,
-  "count": 123005,
+  "count": 123375,
   "unsupportedRules": 81,
   "discardedRules": 0,
   "sourceSHA256": [
-    "8b956329a40c2661526246723db76ee0631731495dc95e1837daec4b3f79d174",
-    "4e27ec866e208f680a7ac412ae99513de7ac7672aad35b470a3c3c4d0e4b0460"
+    "3b74ddc3e2b8e0ff9aa5f75befb18171714e75a35aefc4d51e37a199ae8de091",
+    "859480a1269bb80fdc6812a80f84c7fca7e56a699e51c666835b24d107ab1fa1"
   ],
   "sources": [
     "https://easylist.to/easylist/easylist.txt",
